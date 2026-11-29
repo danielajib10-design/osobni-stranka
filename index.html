@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" --> 
   <meta name="color-scheme" content="light dark">
   <title>Daniel Ajib – osobní stránka</title>
   <link rel="stylesheet" href="style.css">
@@ -13,7 +12,7 @@
 
   <header class="site-header">
     <h1>Daniel Ajib</h1>
-    <p>Jsem 17 letý kluk.</p>
+    <p>Jsem 17letý student střední průmyslové školy se zájmem o programování a hardware.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -29,37 +28,41 @@
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
       <figure>
-        <figcaption>
-<img src="img/MojeFotka.jpg" alt="Moje fotka">
-</figcaption>
+        <img src="img/MojeFotka.jpg" alt="Portrétní fotografie Daniela Ajiba">
+        <figcaption>Daniel Ajib</figcaption>
       </figure>
-      <p>Studuju 3.rok na střední průmyslové škole. Mám rád kamarády a jídlo.</p>
+      <p>Studuju 3. rok na střední průmyslové škole. Ve volném čase rád trávím čas s kamarády, zajímám se o dobré jídlo a stavím vlastní elektronické projekty.</p>
+      <blockquote>
+        <p>„Pozornost je nejvzácnější a nejčistší forma velkorysosti.“</p>
+        <footer>— Simone Weil</footer>
+      </blockquote>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      
+
       <article class="card">
         <h3>Chytrý žalovníčkový systém</h3>
-        <img src="img/ZalovnickovySystem.PNG" alt="Fotka projektu"> 
-        <p>Při pípnutí kartou to zapíše čas a přečte to údaje na kartě.</p>
+        <img src="img/ZalovnickovySystem.jpg" alt="RFID čtečka zapojená na nepájivém poli s přiloženou čipovou kartou">
+        <p>Při pípnutí kartou systém zapíše aktuální čas a přečte uložené údaje na kartě.</p>
       </article>
 
-       <article class="card">
+      <article class="card">
         <h3>Stavění počítače</h3>
-        <img src="img/StavbaPocitace.PNG" alt="Fotka projektu">
-        <p>Stavím si vlastní počítač.</p>
+        <img src="img/StavbaPocitace.PNG" alt="Sestavování komponent stolního počítače">
+        <p>Výběr komponent a kompletní sestavení vlastního stolního počítače.</p>
       </article>
 
-       <article class="card">
-        <h3>Chytrý žalovníčkový systém</h3>
-       <img src="img/Cislo.JPEG" alt="Fotka projektu">
-        <p>Při zmáčknutí tlačitka se zobrazí dané číslo.</p>
+      <article class="card">
+        <h3>Digitální počítadlo s displejem</h3>
+        <img src="img/Cislo.jpg" alt="Mikrokontrolér Pro Micro a sedmisegmentový displej na nepájivém poli zobrazující číslo 8">
+        <p>Elektronický obvod s mikrokontrolérem, kde se po stisknutí tlačítka zobrazí dané číslo na sedmisegmentovém displeji.</p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
+
       <table>
         <caption>Programování</caption>
         <thead>
@@ -71,27 +74,28 @@
         <tbody>
           <tr>
             <th scope="row">Java</th>
-            <td>Pokročilí</td>
+            <td>Pokročilý</td>
           </tr>
-        </tbody>
-         <tbody>
           <tr>
             <th scope="row">C#</th>
             <td>Začátečník</td>
           </tr>
         </tbody>
-</table>
-</section>
-<section>
-<table>
+      </table>
+
+      <table>
         <caption>Jazyky</caption>
-         <tbody>
+        <thead>
+          <tr>
+            <th scope="col">Jazyk</th>
+            <th scope="col">Úroveň</th>
+          </tr>
+        </thead>
+        <tbody>
           <tr>
             <th scope="row">Čeština</th>
             <td>C2</td>
           </tr>
-        </tbody>
-         <tbody>
           <tr>
             <th scope="row">Angličtina</th>
             <td>C1</td>
@@ -103,15 +107,14 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">danielajib10@gmail.com</a></p>
+        <p>E-mail: <a href="mailto:danielajib10@gmail.com">danielajib10@gmail.com</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© 2026 Ajib</p>
+    <p>© 2026 Daniel Ajib</p>
   </footer>
 </body>
 </html>
